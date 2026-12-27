@@ -1,6 +1,6 @@
 # animphys
 
-Vingt-neuf animations de physique à projeter en cours, du niveau de la licence et des
+Vingt-huit animations de physique à projeter en cours, du niveau de la licence et des
 classes préparatoires : ondes, optique, mécanique quantique, physique statistique,
 thermique, électrochimie. Chacune s'ouvre dans une fenêtre où l'on règle un paramètre,
 et que l'on met en pause pour commenter.
@@ -36,7 +36,6 @@ Les autres touches sont données avec chaque animation.
 
 ## Les animations
 
-- Mécanique : [Anneau sur une tige en rotation](#anneau-sur-une-tige-en-rotation)
 - Mécanique quantique : [Effet tunnel](#effet-tunnel), [Paquet d'ondes libre et inégalité de Heisenberg](#paquet-dondes-libre-et-inégalité-de-heisenberg), [Quantification par le puits fini](#quantification-par-le-puits-fini), [Superposition d'états dans le puits infini](#superposition-détats-dans-le-puits-infini)
 - Ondes : [Onde progressive](#onde-progressive), [Onde stationnaire](#onde-stationnaire), [Vitesse de phase et vitesse de groupe](#vitesse-de-phase-et-vitesse-de-groupe), [Paquet d'ondes par superposition](#paquet-dondes-par-superposition), [Polarisation d'une onde plane](#polarisation-dune-onde-plane), [Réflexion sur un conducteur parfait](#réflexion-sur-un-conducteur-parfait), [Effet de peau](#effet-de-peau), [Guide d'ondes](#guide-dondes), [Lignes de champ d'un dipôle oscillant](#lignes-de-champ-dun-dipôle-oscillant), [Rayonnement d'une charge accélérée](#rayonnement-dune-charge-accélérée)
 - Optique : [Michelson en lame d'air](#michelson-en-lame-dair), [Michelson en coin d'air](#michelson-en-coin-dair), [Localisation des franges du coin d'air](#localisation-des-franges-du-coin-dair), [Trous d'Young en lumière blanche](#trous-dyoung-en-lumière-blanche)
@@ -44,20 +43,6 @@ Les autres touches sont données avec chaque animation.
 - Thermique : [Diffusion thermique dans une barre](#diffusion-thermique-dans-une-barre), [Température de contact](#température-de-contact)
 - Signal : [Fenêtrage et fuite spectrale](#fenêtrage-et-fuite-spectrale)
 - Électrochimie : [Montage à trois électrodes](#montage-à-trois-électrodes)
-
-### Mécanique
-
-#### Anneau sur une tige en rotation
-
-![Anneau sur une tige en rotation : les trajectoires en spirale, sans et avec frottement](captures/AnneauTigeTournante.png)
-
-Un anneau glisse sur une tige horizontale qui tourne à vitesse constante. On trace sa trajectoire vue du sol, avec et sans frottement, jusqu'à la butée au bout de la tige. Une seconde figure compare r(t) à la solution exacte sans frottement, r₀ ch(ωt).
-
-On règle dans le script la vitesse de rotation, la position de lâcher et le coefficient de frottement.
-
-```bash
-python scripts/Meca/AnneauTigeTournante.py
-```
 
 ### Mécanique quantique
 

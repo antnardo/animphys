@@ -87,7 +87,6 @@ def coin_superpose(anim):
 
 
 MISES_EN_PLACE = {
-    "AnneauTigeTournante": images(400),
     "AtmosphereIsotherme": images(150),
     "Boltzmann": boltzmann,
     "Brownien": images(800),
