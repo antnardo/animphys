@@ -749,13 +749,14 @@ class DipoleOscillant(Animation):
         if self.zones:
             theta = np.linspace(0, 2 * np.pi, 200)
             rz = 1 / (2 * np.pi)
-            ax.plot(rz * np.cos(theta), rz * np.sin(theta), "--", color="0.5", lw=1)
-            ax.text(rz * 0.75, rz * 0.75, r"$r = \lambda/2\pi$", color="0.4", fontsize=11)
+            nom = r"$r = \lambda/2\pi$"
+            ax.plot(rz * np.cos(theta), rz * np.sin(theta), "--", color="0.5", lw=1, label=nom)
+            ax.legend(loc="upper left", bbox_to_anchor=(1.02, 0.92), frameon=False)
         (self.fleche,) = ax.plot([], [], color="black", lw=4, solid_capstyle="butt")
         ax.set(xlim=(-self.taille, self.taille), ylim=(-self.taille, self.taille))
         ax.set(xlabel=r"$x/\lambda$", ylabel=r"$z/\lambda$", aspect="equal")
         ax.set_title(r"Dipôle $p_0\cos(\omega t)\,\vec u_z$ : lignes de $\vec E$")
-        self.horloge(ax, "$t = {t:.2f}\\,T$", position=(0.02, 0.95))
+        self.horloge(ax, "$t = {t:.2f}\\,T$", position=(1.04, 0.95))  # hors des lignes
 
     def dessiner(self):
         if self.contours is not None:
